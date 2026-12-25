@@ -41,7 +41,7 @@ provides hands-on practice with:
 ## Repository structure
 
 ```text
-Python-Basics-DSV-01-main/
+NumPy_Question/
 ├── DSV_Assingnment.ipynb
 ├── NumPy_Lab_Practice_Questions_.ipynb
 └── README.md
